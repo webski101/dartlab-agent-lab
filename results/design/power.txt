@@ -1,0 +1,7 @@
+delta=+0.00  rejection rate=0.035
+delta=+0.05  rejection rate=0.170
+delta=+0.10  rejection rate=0.532
+delta=+0.15  rejection rate=0.717
+delta=+0.20  rejection rate=0.883
+delta=-0.10  rejection rate=0.463
+delta=-0.15  rejection rate=0.790
