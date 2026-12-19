@@ -1,0 +1,503 @@
+{
+ "code_wall_s": {
+  "B_mean": 0.727,
+  "G_mean": 0.333,
+  "mean_diff": -0.395,
+  "pairs_G_less": 5,
+  "pairs_G_more": 19,
+  "sign_test_p": 0.006610751152038574,
+  "ties": 0
+ },
+ "duration_ms": {
+  "B_mean": 36249.875,
+  "G_mean": 46806.5,
+  "mean_diff": 10556.625,
+  "pairs_G_less": 3,
+  "pairs_G_more": 21,
+  "sign_test_p": 0.0002771615982055664,
+  "ties": 0
+ },
+ "pairs": [
+  {
+   "code_wall_s": [
+    0.247,
+    0.086
+   ],
+   "duration_ms": [
+    36470,
+    33293
+   ],
+   "pair": "r1-b1",
+   "tokens": [
+    165204,
+    162248
+   ],
+   "tool_uses": [
+    8,
+    13
+   ]
+  },
+  {
+   "code_wall_s": [
+    0.302,
+    0.147
+   ],
+   "duration_ms": [
+    49980,
+    31676
+   ],
+   "pair": "r1-b2",
+   "tokens": [
+    168022,
+    162278
+   ],
+   "tool_uses": [
+    13,
+    6
+   ]
+  },
+  {
+   "code_wall_s": [
+    0.428,
+    0.291
+   ],
+   "duration_ms": [
+    64279,
+    40928
+   ],
+   "pair": "r1-b3",
+   "tokens": [
+    174555,
+    163038
+   ],
+   "tool_uses": [
+    14,
+    8
+   ]
+  },
+  {
+   "code_wall_s": [
+    0.217,
+    0.029
+   ],
+   "duration_ms": [
+    42513,
+    25498
+   ],
+   "pair": "r1-b4",
+   "tokens": [
+    165676,
+    160853
+   ],
+   "tool_uses": [
+    9,
+    6
+   ]
+  },
+  {
+   "code_wall_s": [
+    0.34,
+    0.265
+   ],
+   "duration_ms": [
+    46659,
+    35861
+   ],
+   "pair": "r1-b5",
+   "tokens": [
+    166780,
+    162619
+   ],
+   "tool_uses": [
+    11,
+    7
+   ]
+  },
+  {
+   "code_wall_s": [
+    0.138,
+    0.119
+   ],
+   "duration_ms": [
+    44708,
+    40186
+   ],
+   "pair": "r1-b6",
+   "tokens": [
+    166313,
+    162317
+   ],
+   "tool_uses": [
+    13,
+    13
+   ]
+  },
+  {
+   "code_wall_s": [
+    0.525,
+    2.824
+   ],
+   "duration_ms": [
+    52209,
+    40499
+   ],
+   "pair": "r1-b7",
+   "tokens": [
+    168667,
+    162535
+   ],
+   "tool_uses": [
+    13,
+    8
+   ]
+  },
+  {
+   "code_wall_s": [
+    0.472,
+    0.255
+   ],
+   "duration_ms": [
+    42047,
+    40053
+   ],
+   "pair": "r1-b8",
+   "tokens": [
+    165946,
+    162301
+   ],
+   "tool_uses": [
+    10,
+    14
+   ]
+  },
+  {
+   "code_wall_s": [
+    0.239,
+    0.17
+   ],
+   "duration_ms": [
+    34899,
+    28058
+   ],
+   "pair": "r2-b1",
+   "tokens": [
+    165256,
+    161299
+   ],
+   "tool_uses": [
+    9,
+    6
+   ]
+  },
+  {
+   "code_wall_s": [
+    0.239,
+    0.175
+   ],
+   "duration_ms": [
+    48099,
+    34971
+   ],
+   "pair": "r2-b2",
+   "tokens": [
+    170989,
+    162133
+   ],
+   "tool_uses": [
+    14,
+    9
+   ]
+  },
+  {
+   "code_wall_s": [
+    0.395,
+    0.287
+   ],
+   "duration_ms": [
+    61903,
+    44058
+   ],
+   "pair": "r2-b3",
+   "tokens": [
+    172795,
+    163765
+   ],
+   "tool_uses": [
+    14,
+    9
+   ]
+  },
+  {
+   "code_wall_s": [
+    0.08,
+    5.254
+   ],
+   "duration_ms": [
+    38851,
+    49607
+   ],
+   "pair": "r2-b4",
+   "tokens": [
+    165014,
+    162819
+   ],
+   "tool_uses": [
+    7,
+    14
+   ]
+  },
+  {
+   "code_wall_s": [
+    0.408,
+    0.233
+   ],
+   "duration_ms": [
+    48395,
+    33712
+   ],
+   "pair": "r2-b5",
+   "tokens": [
+    165095,
+    162334
+   ],
+   "tool_uses": [
+    11,
+    8
+   ]
+  },
+  {
+   "code_wall_s": [
+    0.182,
+    0.058
+   ],
+   "duration_ms": [
+    41236,
+    28591
+   ],
+   "pair": "r2-b6",
+   "tokens": [
+    167661,
+    161376
+   ],
+   "tool_uses": [
+    7,
+    6
+   ]
+  },
+  {
+   "code_wall_s": [
+    0.285,
+    3.415
+   ],
+   "duration_ms": [
+    41802,
+    45915
+   ],
+   "pair": "r2-b7",
+   "tokens": [
+    165419,
+    162884
+   ],
+   "tool_uses": [
+    9,
+    10
+   ]
+  },
+  {
+   "code_wall_s": [
+    0.359,
+    0.255
+   ],
+   "duration_ms": [
+    45308,
+    33769
+   ],
+   "pair": "r2-b8",
+   "tokens": [
+    167549,
+    162233
+   ],
+   "tool_uses": [
+    12,
+    8
+   ]
+  },
+  {
+   "code_wall_s": [
+    0.121,
+    0.097
+   ],
+   "duration_ms": [
+    31357,
+    30600
+   ],
+   "pair": "r3-b1",
+   "tokens": [
+    163703,
+    161218
+   ],
+   "tool_uses": [
+    7,
+    12
+   ]
+  },
+  {
+   "code_wall_s": [
+    0.273,
+    0.104
+   ],
+   "duration_ms": [
+    49319,
+    30293
+   ],
+   "pair": "r3-b2",
+   "tokens": [
+    167681,
+    161366
+   ],
+   "tool_uses": [
+    12,
+    7
+   ]
+  },
+  {
+   "code_wall_s": [
+    0.449,
+    0.151
+   ],
+   "duration_ms": [
+    63397,
+    37816
+   ],
+   "pair": "r3-b3",
+   "tokens": [
+    174280,
+    162798
+   ],
+   "tool_uses": [
+    12,
+    9
+   ]
+  },
+  {
+   "code_wall_s": [
+    0.287,
+    0.073
+   ],
+   "duration_ms": [
+    48932,
+    27214
+   ],
+   "pair": "r3-b4",
+   "tokens": [
+    166734,
+    160755
+   ],
+   "tool_uses": [
+    10,
+    6
+   ]
+  },
+  {
+   "code_wall_s": [
+    0.335,
+    0.242
+   ],
+   "duration_ms": [
+    43994,
+    35125
+   ],
+   "pair": "r3-b5",
+   "tokens": [
+    166387,
+    162450
+   ],
+   "tool_uses": [
+    11,
+    10
+   ]
+  },
+  {
+   "code_wall_s": [
+    0.142,
+    0.181
+   ],
+   "duration_ms": [
+    50456,
+    37945
+   ],
+   "pair": "r3-b6",
+   "tokens": [
+    169469,
+    163007
+   ],
+   "tool_uses": [
+    9,
+    7
+   ]
+  },
+  {
+   "code_wall_s": [
+    1.052,
+    2.52
+   ],
+   "duration_ms": [
+    45970,
+    47905
+   ],
+   "pair": "r3-b7",
+   "tokens": [
+    166420,
+    162793
+   ],
+   "tool_uses": [
+    11,
+    15
+   ]
+  },
+  {
+   "code_wall_s": [
+    0.466,
+    0.228
+   ],
+   "duration_ms": [
+    50573,
+    36424
+   ],
+   "pair": "r3-b8",
+   "tokens": [
+    170575,
+    162861
+   ],
+   "tool_uses": [
+    10,
+    8
+   ]
+  }
+ ],
+ "tokens": {
+  "B_mean": 162261.667,
+  "G_mean": 167757.917,
+  "mean_diff": 5496.25,
+  "pairs_G_less": 0,
+  "pairs_G_more": 24,
+  "sign_test_p": 1.1920928955078125e-07,
+  "ties": 0
+ },
+ "tokens_above_pilot_floor": {
+  "B_mean": 5204.7,
+  "G_mean": 10700.9,
+  "floor": 157057,
+  "note": "floor = tokens of a near-empty pilot session; approximates fixed per-session overhead",
+  "ratio": 2.056
+ },
+ "tool_uses": {
+  "B_mean": 9.125,
+  "G_mean": 10.667,
+  "mean_diff": 1.542,
+  "pairs_G_less": 6,
+  "pairs_G_more": 17,
+  "sign_test_p": 0.03468966484069824,
+  "ties": 1
+ }
+}

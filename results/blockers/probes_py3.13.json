@@ -1,0 +1,253 @@
+{
+ "B10_queue": {
+  "note": "mean_wait_queue is Wq (a time); Lq (a count) and P(N>k) are not provided; only M/M/1",
+  "output": {
+   "mean_system_time": 0.5,
+   "mean_wait_queue": 0.3888888888888889,
+   "model": "stationary M/M/1",
+   "stable": true,
+   "utilization": 0.7777777777777778
+  }
+ },
+ "B11_causal": {
+  "adjust for mediator (abstains, good)": {
+   "reason": "invalid adjustment",
+   "status": "ABSTAIN"
+  },
+  "one assumption flag missing": {
+   "reason": "unsupported assumptions",
+   "status": "ABSTAIN"
+  },
+  "pure RCT with edges=[]": {
+   "reason": "unknown node",
+   "status": "ABSTAIN"
+  }
+ },
+ "B1_connectivity_tuple_edges": {
+  "call": "graph({'nodes': 3, 'edges': [(0, 1), (1, 2)]})",
+  "observed": {
+   "error": "ValueError: Integer endpoints required",
+   "ok": false
+  },
+  "with_lists": {
+   "ok": true,
+   "result": {
+    "component_sizes": [
+     3
+    ],
+    "largest_component_fraction_original": 1.0,
+    "scope": "undirected static connectivity, not service availability"
+   }
+  }
+ },
+ "B2_push_sum_underflow_on_valid_graph": {
+  "call": "push_sum(P03 graph, steps=s)",
+  "first_failing_steps": 587,
+  "note": "node 0 has no in-edges, so its weight is (1/3)^t; the API advertises steps up to 1000",
+  "observed_at_1000": {
+   "error": "ValueError: Consensus weights underflow",
+   "ok": false
+  }
+ },
+ "B3_push_sum_size_message": {
+  "call": "push_sum(initial=[1.0]*200, edges=[], steps=1)",
+  "note": "values are 1.0 (finite, |x| <= 1e9); the real violation is length > 128",
+  "observed": {
+   "error": "ValueError: Expected a finite numeric vector with magnitude at most 1e9",
+   "ok": false
+  }
+ },
+ "B4_dict_only_signature": {
+  "call": "regret([[1,-1],[-1,1]], 100)",
+  "observed": {
+   "error": "TypeError: regret() takes 1 positional argument but 2 were given",
+   "ok": false
+  }
+ },
+ "B5_unknown_keys_ignored": {
+  "connectivity directed=True": {
+   "ok": true,
+   "result": {
+    "component_sizes": [
+     3
+    ],
+    "largest_component_fraction_original": 1.0,
+    "scope": "undirected static connectivity, not service availability"
+   }
+  },
+  "connectivity remove (typo)": {
+   "ok": true,
+   "result": {
+    "component_sizes": [
+     4
+    ],
+    "largest_component_fraction_original": 1.0,
+    "scope": "undirected static connectivity, not service availability"
+   }
+  },
+  "push_sum multigraph=True": {
+   "ok": true,
+   "result": {
+    "estimates": [
+     6.0,
+     2.0,
+     3.0
+    ],
+    "initial_mean": 3.0,
+    "mass_error": 0.0,
+    "max_error": 3.0,
+    "weight_error": 0.0
+   }
+  },
+  "queue servers=2": {
+   "ok": true,
+   "result": {
+    "mean_system_time": null,
+    "mean_wait_queue": null,
+    "model": "stationary M/M/1",
+    "stable": false,
+    "utilization": 1.5
+   }
+  },
+  "ramsey colours=3": {
+   "ok": true,
+   "result": {
+    "colourings_examined": 111,
+    "formal_kernel_verified": false,
+    "red_edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "status": "COUNTEREXAMPLE"
+   }
+  },
+  "regret exact=True": {
+   "ok": true,
+   "result": {
+    "column_policy": [
+     1.0
+    ],
+    "duality_gap": 0.0,
+    "iterations": 1,
+    "lower_value": 1.0,
+    "row_policy": [
+     1.0
+    ],
+    "upper_value": 1.0
+   }
+  }
+ },
+ "B6_float_outputs": {
+  "causal_D02": 0.5,
+  "exact_D02": "1/2",
+  "exact_P02": "981/251",
+  "exact_Q03": "15/2",
+  "note": "causal.estimate computes with Fraction internally and then returns float()",
+  "push_sum_P02": 3.9083665338645415,
+  "queue_Q03": 7.4999999999999964
+ },
+ "B7_regret_cap": {
+  "R04 [[1e6,0],[0,1]] exact 1000000/1000001": {
+   "column_policy": [
+    5e-05,
+    0.99995
+   ],
+   "duality_gap": 49.99995,
+   "iterations": 10000,
+   "lower_value": 5e-05,
+   "row_policy": [
+    0.99995,
+    5e-05
+   ],
+   "upper_value": 50.0
+  },
+  "R05 sign question, exact value 3/205": {
+   "duality_gap": 0.13958981313877106,
+   "lower_value": -0.07424725605855627,
+   "upper_value": 0.06534255708021477
+  },
+  "R06 support, exact columns {3,4}": [
+   0.006598247404236693,
+   2.8000000000000003e-05,
+   0.0008895340928057537,
+   0.44918767016071387,
+   0.543296548342243
+  ],
+  "steps=10001": {
+   "error": "ValueError: Invalid game or iteration count",
+   "ok": false
+  }
+ },
+ "B8_ramsey_scope": {
+  "n=5": {
+   "colourings_examined": 111,
+   "formal_kernel_verified": false,
+   "red_edges": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "status": "COUNTEREXAMPLE"
+  },
+  "n=7": {
+   "error": "ValueError: Only 3 through 6 vertices supported",
+   "ok": false
+  },
+  "note": "returns the first triangle-free witness modulo colour reversal; no counts, minima or n>6"
+ },
+ "B9_connectivity_semantics": {
+  "directed_input_treated_as_undirected": {
+   "component_sizes": [
+    2
+   ],
+   "largest_component_fraction_original": 1.0,
+   "scope": "undirected static connectivity, not service availability"
+  },
+  "fraction_denominator_is_original_n": {
+   "component_sizes": [
+    3
+   ],
+   "largest_component_fraction_original": 0.6,
+   "scope": "undirected static connectivity, not service availability"
+  },
+  "one_based_label": {
+   "error": "ValueError: Invalid graph",
+   "ok": false
+  }
+ }
+}

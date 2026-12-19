@@ -1,0 +1,50 @@
+{
+ "differing": [
+  {
+   "logged_rc": 1,
+   "logged_stdout": "359c82f93a19",
+   "replay_rc": 0,
+   "replay_stderr_tail": "",
+   "replay_stdout": "f098839e3791",
+   "run": 1,
+   "task": "C02",
+   "ws": "G-r1-b2"
+  },
+  {
+   "logged_rc": 1,
+   "logged_stdout": "b829551cde16",
+   "replay_rc": 0,
+   "replay_stderr_tail": "",
+   "replay_stdout": "4204ca129bdb",
+   "run": 1,
+   "task": "C03",
+   "ws": "G-r1-b3"
+  },
+  {
+   "logged_rc": 1,
+   "logged_stdout": "0f2f0e5206f4",
+   "replay_rc": 0,
+   "replay_stderr_tail": "",
+   "replay_stdout": "4968c22d0eec",
+   "run": 1,
+   "task": "C06",
+   "ws": "G-r1-b6"
+  },
+  {
+   "logged_rc": 0,
+   "logged_stdout": "fb62388e5766",
+   "replay_rc": 0,
+   "replay_stderr_tail": "",
+   "replay_stdout": "ae18b8d802a6",
+   "run": 1,
+   "task": "C07",
+   "ws": "G-r2-b7"
+  }
+ ],
+ "engine_dir_sha256": "0c857f6a1058f135cac52cbb0a8ce1c4f4f6b00820cba24aba84b5a635f7553f",
+ "equivalent_after_normalising": 5,
+ "identical": 221,
+ "logged_failures": 9,
+ "python": "3.13.18",
+ "runs": 230
+}

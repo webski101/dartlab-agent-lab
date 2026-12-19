@@ -1,0 +1,9 @@
+{
+ "differing": [],
+ "engine_dir_sha256": "2e598a3cfb78229db145391077850b42770d9f77ebd7e63ae6f1a7951347b9e1",
+ "equivalent_after_normalising": 6,
+ "identical": 224,
+ "logged_failures": 9,
+ "python": "3.13.18",
+ "runs": 230
+}

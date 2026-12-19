@@ -1,2 +1,4 @@
-results/raw/
+_engine/
+_AGENTS.md
+_check/
 __pycache__/

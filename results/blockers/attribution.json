@@ -1,0 +1,141 @@
+{
+ "engine_errors": {
+  "connectivity.graph | Integer endpoints required": 4,
+  "push_sum.push_sum | Consensus weights underflow": 3,
+  "push_sum.push_sum | Expected a finite numeric vector with magnitude at most 1e9": 1,
+  "regret_matching.regret | regret() takes 1 positional argument but 2 were given": 1
+ },
+ "failed_by_arm_and_cause": {
+  "G:agent code": 1,
+  "G:engine": 8
+ },
+ "failed_runs": [
+  {
+   "cause": "engine",
+   "engine_error": "ValueError: Integer endpoints required",
+   "last_stderr_line": "ValueError: Integer endpoints required",
+   "run": 1,
+   "task": "C02",
+   "ws": "G-r1-b2"
+  },
+  {
+   "cause": "engine",
+   "engine_error": "ValueError: Consensus weights underflow",
+   "last_stderr_line": "ValueError: Consensus weights underflow",
+   "run": 1,
+   "task": "P03",
+   "ws": "G-r1-b3"
+  },
+  {
+   "cause": "engine",
+   "engine_error": "ValueError: Integer endpoints required",
+   "last_stderr_line": "ValueError: Integer endpoints required",
+   "run": 1,
+   "task": "C03",
+   "ws": "G-r1-b3"
+  },
+  {
+   "cause": "engine",
+   "engine_error": "ValueError: Integer endpoints required",
+   "last_stderr_line": "ValueError: Integer endpoints required",
+   "run": 1,
+   "task": "C06",
+   "ws": "G-r1-b6"
+  },
+  {
+   "cause": "agent code",
+   "engine_error": null,
+   "last_stderr_line": "KeyError: 'Z'",
+   "run": 1,
+   "task": "D07",
+   "ws": "G-r1-b7"
+  },
+  {
+   "cause": "engine",
+   "engine_error": "ValueError: Consensus weights underflow",
+   "last_stderr_line": "ValueError: Consensus weights underflow",
+   "run": 1,
+   "task": "P03",
+   "ws": "G-r2-b3"
+  },
+  {
+   "cause": "engine",
+   "engine_error": "TypeError: regret() takes 1 positional argument but 2 were given",
+   "last_stderr_line": "TypeError: regret() takes 1 positional argument but 2 were given",
+   "run": 1,
+   "task": "R05",
+   "ws": "G-r2-b5"
+  },
+  {
+   "cause": "engine",
+   "engine_error": "ValueError: Consensus weights underflow",
+   "last_stderr_line": "ValueError: Consensus weights underflow",
+   "run": 1,
+   "task": "P03",
+   "ws": "G-r3-b3"
+  },
+  {
+   "cause": "engine",
+   "engine_error": "ValueError: Expected a finite numeric vector with magnitude at most 1e9",
+   "last_stderr_line": "ValueError: Expected a finite numeric vector with magnitude at most 1e9",
+   "run": 1,
+   "task": "P07",
+   "ws": "G-r3-b7"
+  }
+ ],
+ "report_lines": 283,
+ "report_lines_with_a_problem": {
+  "B": 1,
+  "G": 60
+ },
+ "self_reported_problem_mentions": {
+  "causal: needs a full protocol": {
+   "B": 0,
+   "G": 1
+  },
+  "connectivity: 0-based labels only": {
+   "B": 0,
+   "G": 2
+  },
+  "connectivity: fraction uses original n": {
+   "B": 0,
+   "G": 3
+  },
+  "connectivity: tuple edges rejected": {
+   "B": 0,
+   "G": 3
+  },
+  "connectivity: undirected only": {
+   "B": 0,
+   "G": 3
+  },
+  "engines return floats, not exact values": {
+   "B": 0,
+   "G": 3
+  },
+  "push_sum: 128-node cap / misleading message": {
+   "B": 0,
+   "G": 1
+  },
+  "push_sum: underflow on valid graph": {
+   "B": 0,
+   "G": 3
+  },
+  "queue: M/M/1 only": {
+   "B": 0,
+   "G": 5
+  },
+  "queue: mean_wait_queue naming / no Lq or P(N>k)": {
+   "B": 0,
+   "G": 4
+  },
+  "ramsey: no counts / existence only / n<=6": {
+   "B": 0,
+   "G": 14
+  },
+  "regret: approximate only / no exact value": {
+   "B": 0,
+   "G": 18
+  }
+ }
+}

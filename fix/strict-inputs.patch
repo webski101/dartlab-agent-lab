@@ -1,0 +1,83 @@
+--- a/engines/six-engine-preview/regret_matching.py
++++ b/engines/six-engine-preview/regret_matching.py
+@@ -2,12 +2,15 @@
+ from math import fsum, isfinite
+ 
+ def vector(xs):
+-    if type(xs) is not list or not xs or len(xs)>128 or any(type(x) not in (float,int) or abs(x)>1e9 or not isfinite(x) for x in xs):
+-        raise ValueError('Expected a finite numeric vector with magnitude at most 1e9')
++    if type(xs) is not list or not xs or len(xs)>128:
++        raise ValueError(f'Expected a list of 1 to 128 numbers, got {len(xs) if type(xs) is list else type(xs).__name__}')
++    if any(type(x) not in (float,int) or abs(x)>1e9 or not isfinite(x) for x in xs):
++        raise ValueError('Expected finite numbers with magnitude at most 1e9')
+ 
+ def regret(d):
+     """Simultaneous full-information regret matching for a zero-sum matrix game."""
+     if type(d) is not dict: raise ValueError('Expected mapping')
++    if set(d)-{'payoffs','steps'}: raise ValueError('Unknown keys: '+', '.join(sorted(map(str,set(d)-{'payoffs','steps'}))))
+     if type(d.get('steps')) is not int or type(d.get('payoffs')) is not list: raise ValueError('Invalid game input')
+     matrix=d['payoffs']
+     steps=d['steps']
+--- a/engines/six-engine-preview/push_sum.py
++++ b/engines/six-engine-preview/push_sum.py
+@@ -2,12 +2,15 @@
+ from math import fsum, isfinite
+ 
+ def vector(xs):
+-    if type(xs) is not list or not xs or len(xs)>128 or any(type(x) not in (float,int) or abs(x)>1e9 or not isfinite(x) for x in xs):
+-        raise ValueError('Expected a finite numeric vector with magnitude at most 1e9')
++    if type(xs) is not list or not xs or len(xs)>128:
++        raise ValueError(f'Expected a list of 1 to 128 numbers, got {len(xs) if type(xs) is list else type(xs).__name__}')
++    if any(type(x) not in (float,int) or abs(x)>1e9 or not isfinite(x) for x in xs):
++        raise ValueError('Expected finite numbers with magnitude at most 1e9')
+ 
+ def push_sum(d):
+     """Directed synchronous consensus, equal split including a self-loop."""
+     if type(d) is not dict: raise ValueError('Expected mapping')
++    if set(d)-{'initial','edges','steps'}: raise ValueError('Unknown keys: '+', '.join(sorted(map(str,set(d)-{'initial','edges','steps'}))))
+     if type(d.get('steps')) is not int or type(d.get('edges')) is not list: raise ValueError('Invalid consensus input')
+     x=d.get('initial')
+     vector(x)
+--- a/engines/six-engine-preview/ramsey.py
++++ b/engines/six-engine-preview/ramsey.py
+@@ -4,6 +4,7 @@
+ def ramsey(d):
+     """Enumerate two-colourings modulo colour reversal for a triangle-free witness."""
+     if type(d) is not dict: raise ValueError('Expected mapping')
++    if set(d)-{'nodes'}: raise ValueError('Unknown keys: '+', '.join(sorted(map(str,set(d)-{'nodes'}))))
+     if type(d.get('nodes')) is not int: raise ValueError('Integer nodes required')
+     n=d['nodes']
+     if not 3<=n<=6:
+--- a/engines/six-engine-preview/connectivity.py
++++ b/engines/six-engine-preview/connectivity.py
+@@ -3,9 +3,10 @@
+ 
+ def graph(d):
+     if type(d) is not dict: raise ValueError('Expected mapping')
++    if set(d)-{'nodes','edges','removed'}: raise ValueError('Unknown keys: '+', '.join(sorted(map(str,set(d)-{'nodes','edges','removed'}))))
+     if type(d.get('nodes')) is not int or type(d.get('edges')) is not list or type(d.get('removed',[])) is not list: raise ValueError('Invalid graph input')
+     if len(d['edges'])>100000 or len(d.get('removed',[]))>10000: raise ValueError('Graph budget')
+-    if any(type(e) is not list or len(e)!=2 or any(type(v) is not int for v in e) for e in d['edges']) or any(type(v) is not int for v in d.get('removed',[])): raise ValueError('Integer endpoints required')
++    if any(type(e) not in (list,tuple) or len(e)!=2 or any(type(v) is not int for v in e) for e in d['edges']) or any(type(v) is not int for v in d.get('removed',[])): raise ValueError('Integer endpoints required')
+     n=int(d['nodes']); edges=d['edges']; removed=set(d.get('removed',[]))
+     if not 1<=n<=10000 or len(edges)>100000 or any(not 0<=v<n for e in edges for v in e) or any(not 0<=v<n for v in removed): raise ValueError('Invalid graph')
+     adj=[set() for _ in range(n)]
+--- a/engines/six-engine-preview/queue_mm1.py
++++ b/engines/six-engine-preview/queue_mm1.py
+@@ -8,5 +8,6 @@
+     return x
+ 
+ def queue(d):
++    if type(d) is dict and set(d)-{'arrival_rate','service_rate'}: raise ValueError('Unknown keys: '+', '.join(sorted(map(str,set(d)-{'arrival_rate','service_rate'}))))
+     a=num(d,'arrival_rate'); m=num(d,'service_rate',1e-9); rho=a/m
+     return {'utilization':rho,'stable':rho<1,'mean_wait_queue':rho/(m-a) if rho<1 else None,'mean_system_time':1/(m-a) if rho<1 else None,'model':'stationary M/M/1'}
+--- a/engines/six-engine-preview/causal.py
++++ b/engines/six-engine-preview/causal.py
+@@ -7,6 +7,7 @@
+ 
+ def validate_protocol(p):
+     if type(p) is not dict: raise ValueError('Protocol must be a mapping')
++    if set(p)-{'treatment','outcome','estimand','selection','confounders','mediators','colliders','adjust','observed','edges','consistency','exchangeability','measurement','temporal_order','no_interference','positivity'}: raise ValueError('Unknown protocol keys: '+', '.join(sorted(map(str,set(p)-{'treatment','outcome','estimand','selection','confounders','mediators','colliders','adjust','observed','edges','consistency','exchangeability','measurement','temporal_order','no_interference','positivity'}))))
+     def name(x): return type(x) is str and 0 < len(x) <= 128
+     for k in ('treatment','outcome','estimand','selection'):
+         if not name(p.get(k)): raise ValueError('Invalid protocol field: '+k)
