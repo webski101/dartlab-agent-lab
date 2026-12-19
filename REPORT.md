@@ -2,7 +2,7 @@
 
 **DartLab Genome `v0.1.0-preview` · all six engines · POIDH 1618 ("Give Your Agent a Computational Research Laboratory")**
 
-**Scripts, logs, transcripts and raw results:** STUDY_REPO_URL (standard library only; `sh fetch_engine.sh && sh run_all.sh` reproduces every number below)
+**Scripts, logs, transcripts and raw results:** https://github.com/webski101/dartlab-agent-lab (standard library only; `sh fetch_engine.sh && sh run_all.sh` reproduces every number below)
 
 ## Summary
 
