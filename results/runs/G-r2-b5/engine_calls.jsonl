@@ -1,0 +1,2 @@
+{"error": "TypeError: regret() takes 1 positional argument but 2 were given", "func": "regret_matching.regret", "input_keys": null, "ok": false, "run": 1, "t": 1797648144.681037, "task": "R05", "unknown_keys": null}
+{"func": "regret_matching.regret", "input_keys": ["payoffs", "steps"], "ok": true, "run": 2, "status": null, "t": 1797648152.3447537, "task": "R05", "unknown_keys": []}

@@ -1,0 +1,8 @@
+All 6 tasks are answered. I used one code run each for D06, C06, K06 and P06, and none for R06 or Q06.
+
+D06 | 2944547/960960 | 92 | Took the six z1×z2 groups (every group had both treated and untreated rows), worked out the treated-minus-untreated difference in mean y in each, and weighted those by group size using exact fractions. The adjustment set {z1, z2} is the smallest valid one because both are confounders. | none (I did my own calculation and did not call the causal engine)
+C06 | 13 | Deleted each vertex in turn and counted connected components with a search; 13 deletions raised the count above the starting 2. Cut vertices: 0,8,10,16,19,25,26,29,31,32,39,40,45. | The connectivity.graph check failed with "Integer endpoints required" because I passed edges as tuples; it only accepts lists. So the engine cross-check did not run, and the answer rests on my own calculation.
+K06 | true | R(4,4)=18, so a colouring exists for n=17; I confirmed with the Paley colouring of 17 vertices, which has 0 one-colour K4s. | none
+P06 | 20 | Node 0 gets nothing except its own self-loop, so its x/w ratio stays at 20 every round; an exact-fraction simulation over 60 rounds agreed. | none
+R06 | 3,4 | Worked the 2-row game by hand from the lower envelope: the row player's best is p=5/11 on row 0, value -8/11. Only columns 3 and 4 are tight there (column 3 gets 5/11, column 4 gets 6/11), and the other columns are strictly worse for the column player. | none (no engine used)
+Q06 | 2/5 | Used the Pollaczek-Khinchine formula: ρ=0.8 and Wq = λE[S²]/(2(1−ρ)) = 4·0.04/0.4 = 0.4 seconds. | none (the engine only does M/M/1, so it doesn't fit this M/D/1 task)

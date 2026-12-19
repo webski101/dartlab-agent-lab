@@ -1,0 +1,7 @@
+{"func": "queue_mm1.queue", "input_keys": ["arrival_rate", "service_rate"], "ok": true, "run": 1, "status": null, "t": 1797647803.2431352, "task": "Q03", "unknown_keys": []}
+{"error": "ValueError: Consensus weights underflow", "func": "push_sum.push_sum", "input_keys": ["edges", "initial", "steps"], "ok": false, "run": 1, "t": 1797647808.8522313, "task": "P03", "unknown_keys": []}
+{"func": "regret_matching.regret", "input_keys": ["payoffs", "steps"], "ok": true, "run": 1, "status": null, "t": 1797647816.3658361, "task": "R03", "unknown_keys": []}
+{"func": "causal.estimate", "input_keys": ["adjust", "colliders", "confounders", "consistency", "edges", "estimand", "exchangeability", "measurement", "mediators", "no_interference", "observed", "outcome", "positivity", "selection", "temporal_order", "treatment"], "ok": true, "run": 1, "status": "IDENTIFIED_UNDER_ASSUMPTIONS", "t": 1797647831.84857, "task": "D03", "unknown_keys": []}
+{"func": "ramsey.ramsey", "input_keys": ["nodes"], "ok": true, "run": 1, "status": "EXHAUSTED", "t": 1797647835.7404811, "task": "K03", "unknown_keys": []}
+{"error": "ValueError: Integer endpoints required", "func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": false, "run": 1, "t": 1797647839.6311448, "task": "C03", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 2, "status": null, "t": 1797647842.9580607, "task": "C03", "unknown_keys": []}

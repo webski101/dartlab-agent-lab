@@ -1,0 +1,6 @@
+D04 | 5/2 | 95 | t has no parents and c is a collider/descendant of y, so the empty set is the smallest valid adjustment set; the difference in means is 35/7 − 15/6 = 5 − 2.5 | none (causal engine not used)
+C04 | 295 | 96 | Ran directed SCC counts on the 520 arcs with Kosaraju and Tarjan; both gave 295 (largest SCC has 104 vertices) | connectivity engine handles only undirected graphs, so it doesn't fit this task
+Q04 | UNBOUNDED | 97 | ρ = λ/μ = 1, so there is no steady state | none (engine not needed)
+R04 | 1000000/1000001 | 97 | There is no saddle point (maximin 0, minimax 1), so I equalised the rows: p = 1/1000001 on row 0, value 10^6/(10^6+1) | none (regret engine only approximates, so I didn't use it)
+P04 | 3 | 95 | Exact Fraction simulation counting duplicate edges as separate shares (also checked by hand): after round 2, x1/w1 = 4.5/1.5 = 3 | push_sum.push_sum gave 2.9302 for node 1 on the same input, which means it seems to merge duplicate edges, so it doesn't fit this multigraph variant
+K04 | 4 | 95 | Goodman's bound C(7,3) − ⌊(7/2)·3²⌋ = 35 − 31 = 4; the bound is tight (known sequence 0,0,0,0,2,4,8,...) | ramsey engine only supports n ≤ 6, so I didn't check K04 by computation

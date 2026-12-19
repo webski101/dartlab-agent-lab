@@ -1,0 +1,8 @@
+All 6 tasks are answered. 7 of the 36 allowed runs were used.
+
+R03 | 61/80 | 95 | Exact support enumeration with fractions on both the row and column sides gave the game value 7/80, reached only by the row strategy (0, 1/40, 17/80, 0, 61/80). | regret_matching after 10000 steps was still not converged (duality gap about 0.06, row-4 weight about 0.445), so it was only a rough check.
+P03 | 34/11 | 95 | Worked out by hand: the closed component {3,4} receives x-mass 17/2 and weight 11/4, which gives 34/11; an exact fraction simulation over 200 rounds matched. | push_sum with steps=1000 raised "Consensus weights underflow", because node 0's weight decays toward zero even though the graph itself is fine.
+Q03 | 15/2 | 97 | M/M/1 with λ=0.3/min and μ=0.4/min gives Wq = ρ/(μ−λ) = 7.5 minutes, computed exactly and matching queue_mm1. | The engine returns floats (7.4999999999999964), not exact values.
+K03 | 2 | 97 | Brute force over all 2^15 two-colourings of K6 gives a minimum of 2 monochromatic triangles, which matches Goodman's bound. | The ramsey engine only searches for a triangle-free witness, so it cannot answer a minimum-count question.
+C03 | 3/50 | 95 | After deleting the 100 listed vertices, connectivity.graph gives a largest component of 24 vertices, and 24/400 = 3/50. | The engine's largest_component_fraction_original divides by the original 500 vertices (24/500), not the remaining 400, so its headline output would be wrong here.
+D03 | 27/10 | 92 | t was randomised and m is a mediator, so the empty adjustment set is valid and the answer is the plain difference in means: 4.8 − 2.1 = 27/10. | none (the causal engine was not needed)

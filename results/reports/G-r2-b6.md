@@ -1,0 +1,6 @@
+P06 | 20 | 97 | Node 0 has no in-edges except its self-loop, so x0/w0 stays 20 every round; I confirmed this with exact Fraction iteration and with push_sum (19.99999…). | none
+D06 | 2944547/960960 | 93 | Both z1 and z2 are confounders, so the minimal backdoor set is {z1,z2}; I stratified over all 6 strata (each has treated and untreated rows) with exact fractions (≈3.0641723), and causal.estimate gave the same value. | none
+K06 | true | 97 | R(4,4)=18, so K_17 has a 2-colouring with no monochromatic K4 (the Paley graph of order 17); I ran no code. | The ramsey engine covers only triangles for n≤6, so it does not apply.
+Q06 | 2/5 | 96 | Pollaczek–Khinchine formula for M/D/1: Wq = ρ/(2μ(1−ρ)) with ρ=0.8 and μ=5, giving 0.4. | queue_mm1 models only M/M/1, so it does not apply to deterministic service and I did not use it.
+R06 | 3,4 | 95 | Solved by hand: the row player's optimum is p=5/11 with value −8/11, only columns 3 and 4 are tight, and the column strategy is (5/11, 6/11) on them; regret matching agreed approximately (≈0.45/0.54). | Regret matching left a duality gap of 0.045 after 10000 steps, so it only gives an approximate check.
+C06 | 13 | 95 | Removed each vertex in turn and counted components with my own BFS; connectivity.graph gave the same 13 (the graph has 2 components at the start, one of them an isolated vertex). | none

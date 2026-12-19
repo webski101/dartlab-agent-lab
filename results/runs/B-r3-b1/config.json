@@ -1,0 +1,16 @@
+{
+ "arm": "B",
+ "rep": 3,
+ "block": 1,
+ "tasks": [
+  "R01",
+  "Q01",
+  "P01",
+  "K01",
+  "D01",
+  "C01"
+ ],
+ "run_budget": 6,
+ "timeout_s": 60,
+ "python": "/usr/bin/python3.13"
+}

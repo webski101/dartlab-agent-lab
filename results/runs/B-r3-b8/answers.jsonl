@@ -1,0 +1,6 @@
+{"confidence": 96.0, "note": "", "runs_used": 1, "t": 1797648335.3161457, "task": "P08", "value": "false"}
+{"confidence": 93.0, "note": "", "runs_used": 1, "t": 1797648343.5286775, "task": "C08", "value": "15"}
+{"confidence": 95.0, "note": "", "runs_used": 0, "t": 1797648343.5561538, "task": "Q08", "value": "47"}
+{"confidence": 96.0, "note": "", "runs_used": 1, "t": 1797648347.5617554, "task": "R08", "value": "52/51"}
+{"confidence": 95.0, "note": "", "runs_used": 1, "t": 1797648351.7103987, "task": "K08", "value": "true"}
+{"confidence": 90.0, "note": "", "runs_used": 0, "t": 1797648351.74149, "task": "D08", "value": "7/3"}

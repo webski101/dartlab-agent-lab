@@ -1,0 +1,6 @@
+{"confidence": 92.0, "note": "", "runs_used": 1, "t": 1797647919.5457823, "task": "D06", "value": "2944547/960960"}
+{"confidence": 95.0, "note": "", "runs_used": 1, "t": 1797647927.00938, "task": "C06", "value": "13"}
+{"confidence": 98.0, "note": "", "runs_used": 1, "t": 1797647930.9367583, "task": "K06", "value": "true"}
+{"confidence": 97.0, "note": "", "runs_used": 1, "t": 1797647936.4476197, "task": "P06", "value": "20"}
+{"confidence": 95.0, "note": "", "runs_used": 0, "t": 1797647943.7969747, "task": "R06", "value": "3,4"}
+{"confidence": 97.0, "note": "", "runs_used": 0, "t": 1797647946.3410065, "task": "Q06", "value": "2/5"}

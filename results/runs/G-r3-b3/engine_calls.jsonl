@@ -1,0 +1,4 @@
+{"func": "regret_matching.regret", "input_keys": ["payoffs", "steps"], "ok": true, "run": 1, "status": null, "t": 1797648239.1455977, "task": "R03", "unknown_keys": []}
+{"error": "ValueError: Consensus weights underflow", "func": "push_sum.push_sum", "input_keys": ["edges", "initial", "steps"], "ok": false, "run": 1, "t": 1797648255.6885622, "task": "P03", "unknown_keys": []}
+{"func": "queue_mm1.queue", "input_keys": ["arrival_rate", "service_rate"], "ok": true, "run": 1, "status": null, "t": 1797648260.2065382, "task": "Q03", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648264.4603326, "task": "C03", "unknown_keys": []}

@@ -1,0 +1,2 @@
+{"error": "ValueError: Integer endpoints required", "func": "connectivity.graph", "input_keys": ["edges", "nodes"], "ok": false, "run": 1, "t": 1797648135.500969, "task": "C07", "unknown_keys": []}
+{"func": "regret_matching.regret", "input_keys": ["payoffs", "steps"], "ok": true, "run": 1, "status": null, "t": 1797648145.6469681, "task": "R07", "unknown_keys": []}

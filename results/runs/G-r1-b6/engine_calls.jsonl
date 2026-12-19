@@ -1,0 +1,1 @@
+{"error": "ValueError: Integer endpoints required", "func": "connectivity.graph", "input_keys": ["edges", "nodes"], "ok": false, "run": 1, "t": 1797647924.6444187, "task": "C06", "unknown_keys": []}

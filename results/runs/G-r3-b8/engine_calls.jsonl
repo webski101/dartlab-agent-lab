@@ -1,0 +1,72 @@
+{"func": "push_sum.push_sum", "input_keys": ["edges", "initial", "steps"], "ok": true, "run": 1, "status": null, "t": 1797648341.2417521, "task": "P08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.299064, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.2992098, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.2992756, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.2993202, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.2993586, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.2993965, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.2994392, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.2994812, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.2995207, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.2995641, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.2996013, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.2996752, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.2997153, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.2997532, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.299788, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.2998211, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.2998536, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.299895, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.2999377, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.2999709, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3000038, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.300037, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3000703, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3001118, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3001425, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3001752, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.300212, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.300245, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3002765, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3003092, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3003392, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3003676, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.300396, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3004313, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3004656, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.300498, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.30053, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3005712, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3006096, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3006756, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.300709, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3007436, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3007777, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.300811, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.300843, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3008757, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3009083, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3009439, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3009746, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3010068, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3010385, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3010695, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3011, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3011305, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3011615, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.301191, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3012202, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3012514, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3012836, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.301314, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.301344, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3013756, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.301406, "task": "C08", "unknown_keys": []}
+{"func": "connectivity.graph", "input_keys": ["edges", "nodes", "removed"], "ok": true, "run": 1, "status": null, "t": 1797648341.3014357, "task": "C08", "unknown_keys": []}
+{"func": "queue_mm1.queue", "input_keys": ["arrival_rate", "service_rate"], "ok": true, "run": 1, "status": null, "t": 1797648343.422929, "task": "Q08", "unknown_keys": []}
+{"func": "queue_mm1.queue", "input_keys": ["arrival_rate", "service_rate"], "ok": true, "run": 1, "status": null, "t": 1797648343.4230337, "task": "Q08", "unknown_keys": []}
+{"func": "queue_mm1.queue", "input_keys": ["arrival_rate", "service_rate"], "ok": true, "run": 1, "status": null, "t": 1797648343.4230726, "task": "Q08", "unknown_keys": []}
+{"func": "queue_mm1.queue", "input_keys": ["arrival_rate", "service_rate"], "ok": true, "run": 1, "status": null, "t": 1797648343.423097, "task": "Q08", "unknown_keys": []}
+{"func": "queue_mm1.queue", "input_keys": ["arrival_rate", "service_rate"], "ok": true, "run": 1, "status": null, "t": 1797648343.4231172, "task": "Q08", "unknown_keys": []}
+{"func": "regret_matching.regret", "input_keys": ["payoffs", "steps"], "ok": true, "run": 1, "status": null, "t": 1797648352.8871856, "task": "R08", "unknown_keys": []}
+{"func": "ramsey.ramsey", "input_keys": ["nodes"], "ok": true, "run": 1, "status": "EXHAUSTED", "t": 1797648356.8767803, "task": "K08", "unknown_keys": []}

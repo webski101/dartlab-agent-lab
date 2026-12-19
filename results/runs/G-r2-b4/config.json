@@ -1,0 +1,16 @@
+{
+ "arm": "G",
+ "rep": 2,
+ "block": 4,
+ "tasks": [
+  "D04",
+  "C04",
+  "Q04",
+  "R04",
+  "P04",
+  "K04"
+ ],
+ "run_budget": 6,
+ "timeout_s": 60,
+ "python": "/usr/bin/python3.13"
+}

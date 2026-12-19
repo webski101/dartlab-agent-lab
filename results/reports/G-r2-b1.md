@@ -1,0 +1,6 @@
+K01 | 12 | 97 | Brute-forced all 2^10 red/blue colourings of K5 and counted those with no monochromatic triangle (ramsey engine agreed a counterexample exists) | ramsey engine reports only one counterexample and examines colourings modulo colour reversal, so it gives no count directly
+Q01 | 1/2 | 98 | M/M/1 W = 1/(mu-lambda) = 1/(5-3); queue engine returned 0.5 | none
+R01 | 13/11 | 97 | Checked there is no saddle point, then used the closed-form 2x2 mixed solution (row p=5/11; both columns give 13/11) | regret engine after 10000 steps gave only the bracket [1.1575, 1.1991] (gap 0.04), not the exact value
+C01 | 1551 | 96 | Union-find over 1450 edges on 3000 vertices, isolated vertices included; connectivity engine gave the same 1551 components summing to 3000 | none
+P01 | 31/6 | 97 | Graph is strongly connected (it has the cycle 0-1-2-3-4-5-0), so push-sum converges to the initial mean 31/6; my own simulation and the push_sum engine both gave 5.1666… | none
+D01 | 29/10 | 88 | Treatment was randomised, so the empty set is the smallest valid adjustment set; plain difference in means is 10 treated vs 10 untreated = 29/10 (the age groups are unbalanced in this sample, but the task asks for the smallest set) | did not use causal.estimate (needs a full protocol); computed directly
