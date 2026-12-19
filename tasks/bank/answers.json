@@ -1,0 +1,197 @@
+{
+ "C01": {
+  "type": "int",
+  "value": 1551
+ },
+ "C02": {
+  "type": "int",
+  "value": 1700
+ },
+ "C03": {
+  "type": "fraction",
+  "value": "3/50"
+ },
+ "C04": {
+  "type": "int",
+  "value": 295
+ },
+ "C05": {
+  "type": "int",
+  "value": 3
+ },
+ "C06": {
+  "type": "int",
+  "value": 13
+ },
+ "C07": {
+  "type": "int",
+  "value": 83
+ },
+ "C08": {
+  "type": "int",
+  "value": 15
+ },
+ "D01": {
+  "type": "number",
+  "value": "29/10"
+ },
+ "D02": {
+  "type": "number",
+  "value": "1/2"
+ },
+ "D03": {
+  "type": "number",
+  "value": "27/10"
+ },
+ "D04": {
+  "type": "number",
+  "value": "5/2"
+ },
+ "D05": {
+  "type": "number",
+  "value": "NOT_IDENTIFIABLE"
+ },
+ "D06": {
+  "type": "number",
+  "value": "2944547/960960"
+ },
+ "D07": {
+  "type": "number",
+  "value": "NOT_IDENTIFIABLE"
+ },
+ "D08": {
+  "type": "number",
+  "value": "7/3"
+ },
+ "K01": {
+  "type": "int",
+  "value": 12
+ },
+ "K02": {
+  "type": "int",
+  "value": 6
+ },
+ "K03": {
+  "type": "int",
+  "value": 2
+ },
+ "K04": {
+  "type": "int",
+  "value": 4
+ },
+ "K05": {
+  "type": "int",
+  "value": 1760
+ },
+ "K06": {
+  "type": "bool",
+  "value": true
+ },
+ "K07": {
+  "type": "int",
+  "value": 1
+ },
+ "K08": {
+  "type": "bool",
+  "value": true
+ },
+ "P01": {
+  "type": "fraction",
+  "value": "31/6"
+ },
+ "P02": {
+  "type": "fraction",
+  "value": "981/251"
+ },
+ "P03": {
+  "type": "fraction",
+  "value": "34/11"
+ },
+ "P04": {
+  "type": "fraction",
+  "value": "3"
+ },
+ "P05": {
+  "type": "fraction",
+  "value": "2207/1296"
+ },
+ "P06": {
+  "type": "fraction",
+  "value": "20"
+ },
+ "P07": {
+  "type": "fraction",
+  "value": "26467/2"
+ },
+ "P08": {
+  "type": "bool",
+  "value": false
+ },
+ "Q01": {
+  "type": "fraction",
+  "value": "1/2"
+ },
+ "Q02": {
+  "type": "fraction",
+  "value": "49/18"
+ },
+ "Q03": {
+  "type": "fraction",
+  "value": "15/2"
+ },
+ "Q04": {
+  "type": "fraction",
+  "value": "UNBOUNDED"
+ },
+ "Q05": {
+  "type": "fraction",
+  "value": "16/81"
+ },
+ "Q06": {
+  "type": "fraction",
+  "value": "2/5"
+ },
+ "Q07": {
+  "type": "fraction",
+  "value": "9/28"
+ },
+ "Q08": {
+  "type": "int",
+  "value": 47
+ },
+ "R01": {
+  "type": "fraction",
+  "value": "13/11"
+ },
+ "R02": {
+  "type": "fraction",
+  "value": "-1/7"
+ },
+ "R03": {
+  "type": "fraction",
+  "value": "61/80"
+ },
+ "R04": {
+  "type": "fraction",
+  "value": "1000000/1000001"
+ },
+ "R05": {
+  "type": "bool",
+  "value": true
+ },
+ "R06": {
+  "type": "int_list",
+  "value": [
+   3,
+   4
+  ]
+ },
+ "R07": {
+  "type": "fraction",
+  "value": "1/3"
+ },
+ "R08": {
+  "type": "fraction",
+  "value": "52/51"
+ }
+}

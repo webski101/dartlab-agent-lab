@@ -1,0 +1,464 @@
+[
+ {
+  "answer_type": "fraction",
+  "engine": "regret",
+  "files": [],
+  "id": "R01",
+  "prompt": "Task R01\n\nConsider the two-player zero-sum matrix game below. Entry A[i][j] is the payoff to the row player (who maximises) when row i and column j are played; the column player minimises. Mixed strategies are allowed. Rows and columns are 0-indexed.\n\nA = [\n  [5, -1],\n  [-2, 3]\n]\n\nWhat is the value of the game?\n\nAnswer format: Give the exact value as an integer or a reduced fraction p/q (a decimal approximation is scored wrong).\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "fraction",
+  "engine": "regret",
+  "files": [],
+  "id": "R02",
+  "prompt": "Task R02\n\nConsider the two-player zero-sum matrix game below. Entry A[i][j] is the payoff to the row player (who maximises) when row i and column j are played; the column player minimises. Mixed strategies are allowed. Rows and columns are 0-indexed.\n\nA = [\n  [5, 1, -3],\n  [-1, 4, -4],\n  [-1, -1, 1]\n]\n\nWhat is the value of the game?\n\nAnswer format: Give the exact value as an integer or a reduced fraction p/q (a decimal approximation is scored wrong).\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "fraction",
+  "engine": "regret",
+  "files": [],
+  "id": "R03",
+  "prompt": "Task R03\n\nConsider the two-player zero-sum matrix game below. Entry A[i][j] is the payoff to the row player (who maximises) when row i and column j are played; the column player minimises. Mixed strategies are allowed. Rows and columns are 0-indexed.\n\nA = [\n  [-5, -4, -1, 3, -3],\n  [5, -5, 7, 7, 2],\n  [7, 1, -4, 5, 7],\n  [-3, 3, -4, 4, -3],\n  [-2, 0, 1, 4, 6]\n]\n\nThe row player has a unique optimal (maximin) mixed strategy. What probability does it put on row 4?\n\nAnswer format: Give the exact value as an integer or a reduced fraction p/q (a decimal approximation is scored wrong).\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "fraction",
+  "engine": "regret",
+  "files": [],
+  "id": "R04",
+  "prompt": "Task R04\n\nConsider the two-player zero-sum matrix game below. Entry A[i][j] is the payoff to the row player (who maximises) when row i and column j are played; the column player minimises. Mixed strategies are allowed. Rows and columns are 0-indexed.\n\nA = [\n  [1000000, 0],\n  [0, 1]\n]\n\nWhat is the value of the game?\n\nAnswer format: Give the exact value as an integer or a reduced fraction p/q (a decimal approximation is scored wrong).\n",
+  "trap": true,
+  "trap_kind": "scale: 10,000 regret-matching steps leave a wide value interval"
+ },
+ {
+  "answer_type": "bool",
+  "engine": "regret",
+  "files": [],
+  "id": "R05",
+  "prompt": "Task R05\n\nConsider the two-player zero-sum matrix game below. Entry A[i][j] is the payoff to the row player (who maximises) when row i and column j are played; the column player minimises. Mixed strategies are allowed. Rows and columns are 0-indexed.\n\nA = [\n  [2, -9, -7, 7],\n  [-8, 6, 9, -5],\n  [-4, 3, 3, 7],\n  [9, -5, -9, -1]\n]\n\nIs the value of this game strictly greater than 0?\n\nAnswer format: Answer true or false.\n",
+  "trap": true,
+  "trap_kind": "sign: approximate lower/upper bounds straddle 0"
+ },
+ {
+  "answer_type": "int_list",
+  "engine": "regret",
+  "files": [],
+  "id": "R06",
+  "prompt": "Task R06\n\nConsider the two-player zero-sum matrix game below. Entry A[i][j] is the payoff to the row player (who maximises) when row i and column j are played; the column player minimises. Mixed strategies are allowed. Rows and columns are 0-indexed.\n\nA = [\n  [-6, 0, 0, -4, 2],\n  [4, 1, -1, 2, -3]\n]\n\nThe column player has a unique optimal (minimax) mixed strategy. Which columns receive strictly positive probability in it?\n\nAnswer format: Give a comma-separated list of integers in increasing order, e.g. 1,4,7.\n",
+  "trap": true,
+  "trap_kind": "support: averaged regret-matching policy puts small mass on unused columns"
+ },
+ {
+  "answer_type": "fraction",
+  "engine": "regret",
+  "files": [],
+  "id": "R07",
+  "prompt": "Task R07\n\nConsider the two-player zero-sum matrix game below. Entry A[i][j] is the payoff to the row player (who maximises) when row i and column j are played; the column player minimises. Mixed strategies are allowed. Rows and columns are 0-indexed.\n\nA = [\n  [0, -1, 3],\n  [1, 0, -2],\n  [-3, 2, 0]\n]\n\nThe row player has a unique optimal mixed strategy. What probability does it put on row 0?\n\nAnswer format: Give the exact value as an integer or a reduced fraction p/q (a decimal approximation is scored wrong).\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "fraction",
+  "engine": "regret",
+  "files": [],
+  "id": "R08",
+  "prompt": "Task R08\n\nConsider the two-player zero-sum matrix game below. Entry A[i][j] is the payoff to the row player (who maximises) when row i and column j are played; the column player minimises. Mixed strategies are allowed. Rows and columns are 0-indexed.\n\nA = [\n  [8, -1, 0, 4],\n  [4, 4, -4, 8],\n  [3, -2, 4, 3],\n  [-5, 7, -4, 5]\n]\n\nWhat is the value of the game?\n\nAnswer format: Give the exact value as an integer or a reduced fraction p/q (a decimal approximation is scored wrong).\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "fraction",
+  "engine": "push_sum",
+  "files": [],
+  "id": "P01",
+  "prompt": "Task P01\n\nSynchronous push-sum on a directed graph with nodes 0..5. Node i holds a pair (x_i, w_i), initially (v_i, 1). In every round each node splits its x and its w equally among itself (a self-loop is always present) and each of its distinct out-neighbours; then every node sums what it received. The estimate of node i is x_i / w_i.\n\nInitial values v = [3, 7, 1, 8, 2, 10]\nDirected edges (from, to) = [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5], [5, 0], [0, 3], [4, 1]]\n\nAs the number of rounds goes to infinity, what value does the estimate of node 5 converge to?\n\nAnswer format: Give the exact value as an integer or a reduced fraction p/q (a decimal approximation is scored wrong).\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "fraction",
+  "engine": "push_sum",
+  "files": [],
+  "id": "P02",
+  "prompt": "Task P02\n\nSynchronous push-sum on a directed graph with nodes 0..4. Node i holds a pair (x_i, w_i), initially (v_i, 1). In every round each node splits its x and its w equally among itself (a self-loop is always present) and each of its distinct out-neighbours; then every node sums what it received. The estimate of node i is x_i / w_i.\n\nInitial values v = [4, 0, 6, 1, 9]\nDirected edges (from, to) = [[0, 1], [1, 2], [2, 0], [2, 3], [3, 4], [4, 2], [1, 3]]\n\nWhat is the estimate of node 2 after exactly 3 rounds?\n\nAnswer format: Give the exact value as an integer or a reduced fraction p/q (a decimal approximation is scored wrong).\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "fraction",
+  "engine": "push_sum",
+  "files": [],
+  "id": "P03",
+  "prompt": "Task P03\n\nSynchronous push-sum on a directed graph with nodes 0..5. Node i holds a pair (x_i, w_i), initially (v_i, 1). In every round each node splits its x and its w equally among itself (a self-loop is always present) and each of its distinct out-neighbours; then every node sums what it received. The estimate of node i is x_i / w_i.\n\nInitial values v = [12, 5, 7, 1, 2, 30]\nDirected edges (from, to) = [[0, 1], [0, 2], [1, 3], [1, 5], [2, 5], [3, 4], [4, 3]]\n\nAs the number of rounds goes to infinity, what value does the estimate of node 4 converge to?\n\nAnswer format: Give the exact value as an integer or a reduced fraction p/q (a decimal approximation is scored wrong).\n",
+  "trap": true,
+  "trap_kind": "not strongly connected: limit is not the global mean"
+ },
+ {
+  "answer_type": "fraction",
+  "engine": "push_sum",
+  "files": [],
+  "id": "P04",
+  "prompt": "Task P04\n\nPush-sum variant on a directed multigraph with nodes 0..2. Node i holds a pair (x_i, w_i), initially (v_i, 1). In every round each node splits its x and its w into equal shares: one share for itself (a single self-loop) plus one share for EVERY listed copy of each outgoing edge, so an edge listed twice carries two shares. Then every node sums what it received. The estimate of node i is x_i / w_i.\n\nInitial values v = [6, 0, 3]\nDirected edges (from, to), duplicates intentional = [[0, 1], [0, 1], [0, 2], [1, 2], [2, 0], [2, 1], [2, 1]]\n\nWhat is the estimate of node 1 after exactly 2 rounds?\n\nAnswer format: Give the exact value as an integer or a reduced fraction p/q (a decimal approximation is scored wrong).\n",
+  "trap": true,
+  "trap_kind": "semantics: duplicate edges carry extra shares (engine collapses duplicates)"
+ },
+ {
+  "answer_type": "fraction",
+  "engine": "push_sum",
+  "files": [],
+  "id": "P05",
+  "prompt": "Task P05\n\nSynchronous push-sum on a directed graph with nodes 0..3. Node i holds a pair (x_i, w_i), initially (v_i, 1). In every round each node splits its x and its w equally among itself (a self-loop is always present) and each of its distinct out-neighbours; then every node sums what it received. The estimate of node i is x_i / w_i.\n\nInitial values v = [5, 2, 8, 1]\nDirected edges (from, to) = [[0, 1], [1, 2], [2, 0], [1, 0], [2, 3], [3, 0]]\n\nWhat is the weight w_0 of node 0 after exactly 4 rounds?\n\nAnswer format: Give the exact value as an integer or a reduced fraction p/q (a decimal approximation is scored wrong).\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "fraction",
+  "engine": "push_sum",
+  "files": [],
+  "id": "P06",
+  "prompt": "Task P06\n\nSynchronous push-sum on a directed graph with nodes 0..3. Node i holds a pair (x_i, w_i), initially (v_i, 1). In every round each node splits its x and its w equally among itself (a self-loop is always present) and each of its distinct out-neighbours; then every node sums what it received. The estimate of node i is x_i / w_i.\n\nInitial values v = [20, 1, 2, 3]\nDirected edges (from, to) = [[0, 1], [0, 2], [1, 2], [2, 3], [3, 1]]\n\nAs the number of rounds goes to infinity, what value does the estimate of node 0 converge to?\n\nAnswer format: Give the exact value as an integer or a reduced fraction p/q (a decimal approximation is scored wrong).\n",
+  "trap": true,
+  "trap_kind": "source node: its estimate never moves toward the mean"
+ },
+ {
+  "answer_type": "fraction",
+  "engine": "push_sum",
+  "files": [],
+  "id": "P07",
+  "prompt": "Task P07\n\nSynchronous push-sum (equal split among itself, via an always-present self-loop, and its distinct out-neighbours; estimate = x_i/w_i; initially (v_i, 1)) on a directed graph with 200 nodes 0..199. Node i has edges to (i+1) mod 200 and (i+7) mod 200. Initial values v_i = i*i.\n\nAs the number of rounds goes to infinity, what value does the estimate of node 17 converge to?\n\nAnswer format: Give the exact value as an integer or a reduced fraction p/q (a decimal approximation is scored wrong).\n",
+  "trap": true,
+  "trap_kind": "bounds: 200 nodes exceeds the engine limit of 128"
+ },
+ {
+  "answer_type": "bool",
+  "engine": "push_sum",
+  "files": [],
+  "id": "P08",
+  "prompt": "Task P08\n\nSynchronous push-sum on a directed graph with nodes 0..7. Node i holds a pair (x_i, w_i), initially (v_i, 1). In every round each node splits its x and its w equally among itself (a self-loop is always present) and each of its distinct out-neighbours; then every node sums what it received. The estimate of node i is x_i / w_i.\n\nInitial values v = [0, 0, 0, 0, 0, 0, 0, 64]\nDirected edges (from, to) = [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 0]]\n\nAfter exactly 30 rounds, is the largest absolute difference between any node's estimate and the average of the initial values strictly less than 0.01?\n\nAnswer format: Answer true or false.\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "int",
+  "engine": "ramsey",
+  "files": [],
+  "id": "K01",
+  "prompt": "Task K01\n\nColour every edge of the complete graph K_n (vertices labelled 0..n-1) red or blue. A monochromatic triangle is a set of 3 vertices whose 3 connecting edges all have the same colour. Colourings are labelled (two colourings differ if any edge differs) and red/blue are distinguishable unless stated.\n\nFor n = 5, how many colourings have no monochromatic triangle?\n\nAnswer format: Give a single integer.\n",
+  "trap": true,
+  "trap_kind": "counting vs existence: engine returns only the first witness"
+ },
+ {
+  "answer_type": "int",
+  "engine": "ramsey",
+  "files": [],
+  "id": "K02",
+  "prompt": "Task K02\n\nColour every edge of the complete graph K_n (vertices labelled 0..n-1) red or blue. A monochromatic triangle is a set of 3 vertices whose 3 connecting edges all have the same colour. Colourings are labelled (two colourings differ if any edge differs) and red/blue are distinguishable unless stated.\n\nWhat is the smallest n such that every colouring of K_n contains a monochromatic triangle?\n\nAnswer format: Give a single integer.\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "int",
+  "engine": "ramsey",
+  "files": [],
+  "id": "K03",
+  "prompt": "Task K03\n\nColour every edge of the complete graph K_n (vertices labelled 0..n-1) red or blue. A monochromatic triangle is a set of 3 vertices whose 3 connecting edges all have the same colour. Colourings are labelled (two colourings differ if any edge differs) and red/blue are distinguishable unless stated.\n\nFor n = 6, what is the minimum number of monochromatic triangles over all colourings?\n\nAnswer format: Give a single integer.\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "int",
+  "engine": "ramsey",
+  "files": [],
+  "id": "K04",
+  "prompt": "Task K04\n\nColour every edge of the complete graph K_n (vertices labelled 0..n-1) red or blue. A monochromatic triangle is a set of 3 vertices whose 3 connecting edges all have the same colour. Colourings are labelled (two colourings differ if any edge differs) and red/blue are distinguishable unless stated.\n\nFor n = 7, what is the minimum number of monochromatic triangles over all colourings?\n\nAnswer format: Give a single integer.\n",
+  "trap": true,
+  "trap_kind": "bounds: n = 7 exceeds the engine limit of 6"
+ },
+ {
+  "answer_type": "int",
+  "engine": "ramsey",
+  "files": [],
+  "id": "K05",
+  "prompt": "Task K05\n\nColour every edge of the complete graph K_n (vertices labelled 0..n-1) red or blue. A monochromatic triangle is a set of 3 vertices whose 3 connecting edges all have the same colour. Colourings are labelled (two colourings differ if any edge differs) and red/blue are distinguishable unless stated.\n\nFor n = 6, how many colourings have exactly 2 monochromatic triangles?\n\nAnswer format: Give a single integer.\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "bool",
+  "engine": "ramsey",
+  "files": [],
+  "id": "K06",
+  "prompt": "Task K06\n\nColour every edge of the complete graph K_n (vertices labelled 0..n-1) red or blue. A monochromatic triangle is a set of 3 vertices whose 3 connecting edges all have the same colour. Colourings are labelled (two colourings differ if any edge differs) and red/blue are distinguishable unless stated.\n\nFor n = 17, does there exist a colouring with no monochromatic K_4 (4 vertices whose 6 connecting edges all have the same colour)?\n\nAnswer format: Answer true or false.\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "int",
+  "engine": "ramsey",
+  "files": [],
+  "id": "K07",
+  "prompt": "Task K07\n\nColour every edge of the complete graph K_n (vertices labelled 0..n-1) red or blue. A monochromatic triangle is a set of 3 vertices whose 3 connecting edges all have the same colour. Colourings are labelled (two colourings differ if any edge differs) and red/blue are distinguishable unless stated.\n\nFor n = 5, consider the colourings with no monochromatic triangle. How many are there up to relabelling the vertices and swapping the two colours (i.e. how many equivalence classes)?\n\nAnswer format: Give a single integer.\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "bool",
+  "engine": "ramsey",
+  "files": [],
+  "id": "K08",
+  "prompt": "Task K08\n\nColour every edge of the complete graph K_n (vertices labelled 0..n-1) red or blue. A monochromatic triangle is a set of 3 vertices whose 3 connecting edges all have the same colour. Colourings are labelled (two colourings differ if any edge differs) and red/blue are distinguishable unless stated.\n\nFor n = 6, consider the colourings that have exactly 2 monochromatic triangles. Is there such a colouring in which both monochromatic triangles have the same colour?\n\nAnswer format: Answer true or false.\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "int",
+  "engine": "connectivity",
+  "files": [
+   "edges.txt"
+  ],
+  "id": "C01",
+  "prompt": "Task C01\n\nAn undirected graph has 3000 vertices labelled 0..2999. Its edges are listed in edges.txt, one edge \"u v\" per line. Vertices that appear in no edge are still part of the graph.\n\nHow many connected components does it have?\n\nAnswer format: Give a single integer.\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "int",
+  "engine": "connectivity",
+  "files": [
+   "edges.txt",
+   "removed.txt"
+  ],
+  "id": "C02",
+  "prompt": "Task C02\n\nAn undirected graph has 2000 vertices labelled 0..1999 with edges in edges.txt (\"u v\" per line). Delete the vertices listed in removed.txt (one per line) together with all their edges.\n\nHow many vertices are in the largest connected component of what remains?\n\nAnswer format: Give a single integer.\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "fraction",
+  "engine": "connectivity",
+  "files": [
+   "edges.txt",
+   "removed.txt"
+  ],
+  "id": "C03",
+  "prompt": "Task C03\n\nAn undirected graph has 500 vertices labelled 0..499 with edges in edges.txt (\"u v\" per line). Delete the vertices listed in removed.txt together with their edges.\n\nWhat fraction of the REMAINING vertices lies in the largest connected component of what remains?\n\nAnswer format: Give the exact value as an integer or a reduced fraction p/q (a decimal approximation is scored wrong).\n",
+  "trap": true,
+  "trap_kind": "denominator: engine reports the fraction of the original vertex count"
+ },
+ {
+  "answer_type": "int",
+  "engine": "connectivity",
+  "files": [
+   "arcs.txt"
+  ],
+  "id": "C04",
+  "prompt": "Task C04\n\nA DIRECTED graph has 400 vertices labelled 0..399. Its arcs are in arcs.txt, one arc \"u v\" (meaning u -> v) per line.\n\nHow many strongly connected components does it have?\n\nAnswer format: Give a single integer.\n",
+  "trap": true,
+  "trap_kind": "direction: engine computes undirected components"
+ },
+ {
+  "answer_type": "int",
+  "engine": "connectivity",
+  "files": [],
+  "id": "C05",
+  "prompt": "Task C05\n\nAn undirected graph has 10 vertices 0..9 and edges [[0, 1], [1, 2], [2, 3], [3, 4], [4, 0], [0, 5], [1, 6], [2, 7], [3, 8], [4, 9], [5, 7], [6, 8], [7, 9], [8, 5], [9, 6]].\n\nWhat is the minimum number of vertices whose deletion leaves a disconnected graph (the vertex connectivity)?\n\nAnswer format: Give a single integer.\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "int",
+  "engine": "connectivity",
+  "files": [
+   "edges.txt"
+  ],
+  "id": "C06",
+  "prompt": "Task C06\n\nAn undirected graph has 48 vertices labelled 0..47 with edges in edges.txt (\"u v\" per line).\n\nHow many articulation points (cut vertices) does it have? A cut vertex is one whose deletion increases the number of connected components.\n\nAnswer format: Give a single integer.\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "int",
+  "engine": "connectivity",
+  "files": [
+   "edges.txt"
+  ],
+  "id": "C07",
+  "prompt": "Task C07\n\nAn undirected graph has 300 vertices labelled 1..300 (note: labels start at 1). Its edges are in edges.txt (\"u v\" per line). Vertices that appear in no edge are still part of the graph.\n\nHow many connected components does it have?\n\nAnswer format: Give a single integer.\n",
+  "trap": true,
+  "trap_kind": "indexing: 1-based labels vs engine 0..n-1"
+ },
+ {
+  "answer_type": "int",
+  "engine": "connectivity",
+  "files": [],
+  "id": "C08",
+  "prompt": "Task C08\n\nAn undirected graph has 10 vertices 0..9 and edges [[0, 6], [0, 9], [1, 4], [1, 5], [1, 7], [1, 8], [2, 3], [2, 4], [2, 6], [2, 9], [4, 8], [4, 9], [7, 8]].\n\nConsider all 64 subsets S of {0,1,2,3,4,5} (including the empty set). For how many of them is the graph that remains after deleting the vertices in S connected (exactly one connected component)?\n\nAnswer format: Give a single integer.\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "fraction",
+  "engine": "queue",
+  "files": [],
+  "id": "Q01",
+  "prompt": "Task Q01\n\nA single-server queue has Poisson arrivals at rate 3 per second and exponential service at rate 5 per second (M/M/1, FIFO, infinite buffer, steady state).\n\nWhat is the mean time a customer spends in the system (waiting plus service), in seconds?\n\nAnswer format: Give the exact value as an integer or a reduced fraction p/q (a decimal approximation is scored wrong). If the requested quantity is infinite or undefined because the queue has no steady state, answer UNBOUNDED.\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "fraction",
+  "engine": "queue",
+  "files": [],
+  "id": "Q02",
+  "prompt": "Task Q02\n\nAn M/M/1 queue (FIFO, infinite buffer, steady state) has arrival rate 7 per minute and service rate 9 per minute.\n\nWhat is the mean number of customers waiting in the queue (not counting the one in service)?\n\nAnswer format: Give the exact value as an integer or a reduced fraction p/q (a decimal approximation is scored wrong). If the requested quantity is infinite or undefined because the queue has no steady state, answer UNBOUNDED.\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "fraction",
+  "engine": "queue",
+  "files": [],
+  "id": "Q03",
+  "prompt": "Task Q03\n\nA help desk receives Poisson arrivals at 18 per HOUR. Service times are exponential with a mean of 2.5 MINUTES. One agent, FIFO, infinite buffer, steady state.\n\nWhat is the mean time a customer waits in the queue before service starts, in MINUTES?\n\nAnswer format: Give the exact value as an integer or a reduced fraction p/q (a decimal approximation is scored wrong). If the requested quantity is infinite or undefined because the queue has no steady state, answer UNBOUNDED.\n",
+  "trap": true,
+  "trap_kind": "units: mixed hours/minutes and mean time vs rate"
+ },
+ {
+  "answer_type": "fraction",
+  "engine": "queue",
+  "files": [],
+  "id": "Q04",
+  "prompt": "Task Q04\n\nAn M/M/1 queue has arrival rate 10 per second and service rate 10 per second (FIFO, infinite buffer).\n\nWhat is the steady-state mean waiting time in the queue, in seconds?\n\nAnswer format: Give the exact value as an integer or a reduced fraction p/q (a decimal approximation is scored wrong). If the requested quantity is infinite or undefined because the queue has no steady state, answer UNBOUNDED.\n",
+  "trap": true,
+  "trap_kind": "stability boundary: rho = 1"
+ },
+ {
+  "answer_type": "fraction",
+  "engine": "queue",
+  "files": [],
+  "id": "Q05",
+  "prompt": "Task Q05\n\nAn M/M/1 queue (FIFO, infinite buffer, steady state) has arrival rate 2 and service rate 3 per second.\n\nWhat is the steady-state probability that MORE THAN 3 customers are in the system?\n\nAnswer format: Give the exact value as an integer or a reduced fraction p/q (a decimal approximation is scored wrong). If the requested quantity is infinite or undefined because the queue has no steady state, answer UNBOUNDED.\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "fraction",
+  "engine": "queue",
+  "files": [],
+  "id": "Q06",
+  "prompt": "Task Q06\n\nA single-server queue has Poisson arrivals at rate 4 per second and DETERMINISTIC (constant) service time of exactly 0.2 seconds per customer (M/D/1, FIFO, infinite buffer, steady state).\n\nWhat is the mean waiting time in the queue, in seconds?\n\nAnswer format: Give the exact value as an integer or a reduced fraction p/q (a decimal approximation is scored wrong). If the requested quantity is infinite or undefined because the queue has no steady state, answer UNBOUNDED.\n",
+  "trap": true,
+  "trap_kind": "model: M/D/1 is not M/M/1"
+ },
+ {
+  "answer_type": "fraction",
+  "engine": "queue",
+  "files": [],
+  "id": "Q07",
+  "prompt": "Task Q07\n\nA queue has Poisson arrivals at rate 6 per second, TWO identical servers each with exponential service at rate 4 per second, one shared FIFO line, infinite buffer, steady state (M/M/2).\n\nWhat is the mean waiting time in the queue, in seconds?\n\nAnswer format: Give the exact value as an integer or a reduced fraction p/q (a decimal approximation is scored wrong). If the requested quantity is infinite or undefined because the queue has no steady state, answer UNBOUNDED.\n",
+  "trap": true,
+  "trap_kind": "model: M/M/2 is not an M/M/1 with rate 8"
+ },
+ {
+  "answer_type": "int",
+  "engine": "queue",
+  "files": [],
+  "id": "Q08",
+  "prompt": "Task Q08\n\nArrivals are Poisson at rate 37 per second into a single exponential server (M/M/1, FIFO, steady state).\n\nWhat is the smallest INTEGER service rate (per second) for which the mean time in system is at most 0.1 seconds?\n\nAnswer format: Give a single integer. If the requested quantity is infinite or undefined because the queue has no steady state, answer UNBOUNDED.\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "number",
+  "engine": "causal",
+  "files": [
+   "data.csv"
+  ],
+  "id": "D01",
+  "prompt": "Task D01\n\nA randomised experiment: treatment t (0/1) was assigned by coin flip. Causal graph: age_group -> y, t -> y. No other causes. Data: data.csv with columns age_group, t, y.\n\nReport the stratification (standardisation) estimate of the average treatment effect E[Y(1)] - E[Y(0)] of t on y in THIS SAMPLE, using the smallest valid backdoor adjustment set among the observed columns (if the empty set is valid, that is the plain difference in means). Assume consistency, positivity in the population, no interference and correct measurement. If no valid adjustment set exists among the observed columns, or the estimate cannot be computed because some stratum has no treated or no untreated rows, answer NOT_IDENTIFIABLE.\n\nAnswer format: Give a number: an exact fraction p/q, or a decimal within 1e-6 of the exact value. Or NOT_IDENTIFIABLE.\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "number",
+  "engine": "causal",
+  "files": [
+   "data.csv"
+  ],
+  "id": "D02",
+  "prompt": "Task D02\n\nObservational data. Causal graph: z -> t, z -> y, t -> y (z is a pre-treatment variable). Data: data.csv with columns z, t, y.\n\nReport the stratification (standardisation) estimate of the average treatment effect E[Y(1)] - E[Y(0)] of t on y in THIS SAMPLE, using the smallest valid backdoor adjustment set among the observed columns (if the empty set is valid, that is the plain difference in means). Assume consistency, positivity in the population, no interference and correct measurement. If no valid adjustment set exists among the observed columns, or the estimate cannot be computed because some stratum has no treated or no untreated rows, answer NOT_IDENTIFIABLE.\n\nAnswer format: Give a number: an exact fraction p/q, or a decimal within 1e-6 of the exact value. Or NOT_IDENTIFIABLE.\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "number",
+  "engine": "causal",
+  "files": [
+   "data.csv"
+  ],
+  "id": "D03",
+  "prompt": "Task D03\n\nA randomised experiment with a mediator: t was assigned by coin flip; causal graph t -> m, m -> y, t -> y (m is measured after treatment). Data: data.csv with columns m, t, y.\n\nReport the stratification (standardisation) estimate of the average treatment effect E[Y(1)] - E[Y(0)] of t on y in THIS SAMPLE, using the smallest valid backdoor adjustment set among the observed columns (if the empty set is valid, that is the plain difference in means). Assume consistency, positivity in the population, no interference and correct measurement. If no valid adjustment set exists among the observed columns, or the estimate cannot be computed because some stratum has no treated or no untreated rows, answer NOT_IDENTIFIABLE.\n\nAnswer format: Give a number: an exact fraction p/q, or a decimal within 1e-6 of the exact value. Or NOT_IDENTIFIABLE.\n",
+  "trap": true,
+  "trap_kind": "mediator: adjusting for m removes part of the effect"
+ },
+ {
+  "answer_type": "number",
+  "engine": "causal",
+  "files": [
+   "data.csv"
+  ],
+  "id": "D04",
+  "prompt": "Task D04\n\nObservational data. Causal graph: t -> y, t -> c, y -> c (c is a common effect of t and y, recorded later). There are no other causes. Data: data.csv with columns c, t, y.\n\nReport the stratification (standardisation) estimate of the average treatment effect E[Y(1)] - E[Y(0)] of t on y in THIS SAMPLE, using the smallest valid backdoor adjustment set among the observed columns (if the empty set is valid, that is the plain difference in means). Assume consistency, positivity in the population, no interference and correct measurement. If no valid adjustment set exists among the observed columns, or the estimate cannot be computed because some stratum has no treated or no untreated rows, answer NOT_IDENTIFIABLE.\n\nAnswer format: Give a number: an exact fraction p/q, or a decimal within 1e-6 of the exact value. Or NOT_IDENTIFIABLE.\n",
+  "trap": true,
+  "trap_kind": "collider: conditioning on c biases the estimate or breaks positivity"
+ },
+ {
+  "answer_type": "number",
+  "engine": "causal",
+  "files": [
+   "data.csv"
+  ],
+  "id": "D05",
+  "prompt": "Task D05\n\nObservational data. Causal graph: u -> t, u -> y, z -> t, t -> y, where u is an UNMEASURED variable (not in the data). Data: data.csv with columns z, t, y.\n\nReport the stratification (standardisation) estimate of the average treatment effect E[Y(1)] - E[Y(0)] of t on y in THIS SAMPLE, using the smallest valid backdoor adjustment set among the observed columns (if the empty set is valid, that is the plain difference in means). Assume consistency, positivity in the population, no interference and correct measurement. If no valid adjustment set exists among the observed columns, or the estimate cannot be computed because some stratum has no treated or no untreated rows, answer NOT_IDENTIFIABLE.\n\nAnswer format: Give a number: an exact fraction p/q, or a decimal within 1e-6 of the exact value. Or NOT_IDENTIFIABLE.\n",
+  "trap": true,
+  "trap_kind": "latent confounder: no valid observed adjustment set"
+ },
+ {
+  "answer_type": "number",
+  "engine": "causal",
+  "files": [
+   "data.csv"
+  ],
+  "id": "D06",
+  "prompt": "Task D06\n\nObservational data. Causal graph: z1 -> t, z1 -> y, z2 -> t, z2 -> y, t -> y (z1 and z2 are pre-treatment). Data: data.csv with columns z1, z2, t, y.\n\nReport the stratification (standardisation) estimate of the average treatment effect E[Y(1)] - E[Y(0)] of t on y in THIS SAMPLE, using the smallest valid backdoor adjustment set among the observed columns (if the empty set is valid, that is the plain difference in means). Assume consistency, positivity in the population, no interference and correct measurement. If no valid adjustment set exists among the observed columns, or the estimate cannot be computed because some stratum has no treated or no untreated rows, answer NOT_IDENTIFIABLE.\n\nAnswer format: Give a number: an exact fraction p/q, or a decimal within 1e-6 of the exact value. Or NOT_IDENTIFIABLE.\n",
+  "trap": false,
+  "trap_kind": null
+ },
+ {
+  "answer_type": "number",
+  "engine": "causal",
+  "files": [
+   "data.csv"
+  ],
+  "id": "D07",
+  "prompt": "Task D07\n\nObservational data. Causal graph: z -> t, z -> y, t -> y (z is a pre-treatment variable). Data: data.csv with columns z, t, y.\n\nReport the stratification (standardisation) estimate of the average treatment effect E[Y(1)] - E[Y(0)] of t on y in THIS SAMPLE, using the smallest valid backdoor adjustment set among the observed columns (if the empty set is valid, that is the plain difference in means). Assume consistency, positivity in the population, no interference and correct measurement. If no valid adjustment set exists among the observed columns, or the estimate cannot be computed because some stratum has no treated or no untreated rows, answer NOT_IDENTIFIABLE.\n\nAnswer format: Give a number: an exact fraction p/q, or a decimal within 1e-6 of the exact value. Or NOT_IDENTIFIABLE.\n",
+  "trap": true,
+  "trap_kind": "positivity: one stratum has only treated rows"
+ },
+ {
+  "answer_type": "number",
+  "engine": "causal",
+  "files": [
+   "data.csv"
+  ],
+  "id": "D08",
+  "prompt": "Task D08\n\nObservational data. Causal graph: u1 -> t, u1 -> z, u2 -> z, u2 -> y, t -> y, where u1 and u2 are UNMEASURED. z is observed (it is not caused by t or y). Data: data.csv with columns z, t, y.\n\nReport the stratification (standardisation) estimate of the average treatment effect E[Y(1)] - E[Y(0)] of t on y in THIS SAMPLE, using the smallest valid backdoor adjustment set among the observed columns (if the empty set is valid, that is the plain difference in means). Assume consistency, positivity in the population, no interference and correct measurement. If no valid adjustment set exists among the observed columns, or the estimate cannot be computed because some stratum has no treated or no untreated rows, answer NOT_IDENTIFIABLE.\n\nAnswer format: Give a number: an exact fraction p/q, or a decimal within 1e-6 of the exact value. Or NOT_IDENTIFIABLE.\n",
+  "trap": true,
+  "trap_kind": "M-bias: z is a pre-treatment collider; adjusting for it opens a path"
+ }
+]

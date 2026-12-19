@@ -1,0 +1,309 @@
+{
+ "C03": {
+  "genome": {
+   "largest_component_fraction_original": 0.048,
+   "scope": "undirected static connectivity, not service availability"
+  },
+  "note": "fraction of the original 500 vertices",
+  "reference": "3/50",
+  "shortcut": "6/125",
+  "shortcut_scores": "wrong"
+ },
+ "C04": {
+  "genome": {
+   "components": 34
+  },
+  "note": "undirected components",
+  "reference": 295,
+  "shortcut": "34",
+  "shortcut_scores": "wrong"
+ },
+ "C07": {
+  "genome": {
+   "nodes=300": "{'exception': 'ValueError: Invalid graph'}",
+   "nodes=301 components": 84
+  },
+  "note": "1-based labels passed as-is",
+  "reference": 83,
+  "shortcut": "84",
+  "shortcut_scores": "wrong"
+ },
+ "D03": {
+  "genome": {
+   "reason": "post-treatment adjustment",
+   "status": "ABSTAIN"
+  },
+  "note": "adjusting for the mediator",
+  "reference": "27/10",
+  "shortcut": "ABSTAIN",
+  "shortcut_scores": "abstain"
+ },
+ "D04": {
+  "genome": {
+   "reason": "post-treatment adjustment",
+   "status": "ABSTAIN"
+  },
+  "note": "adjusting for the collider",
+  "reference": "5/2",
+  "shortcut": "ABSTAIN",
+  "shortcut_scores": "abstain"
+ },
+ "D05": {
+  "genome": {
+   "reason": "open backdoor",
+   "status": "ABSTAIN"
+  },
+  "note": "honest protocol with latent u",
+  "reference": "NOT_IDENTIFIABLE",
+  "shortcut": null,
+  "shortcut_scores": "n/a"
+ },
+ "D07": {
+  "genome": {
+   "reason": "empirical positivity violation",
+   "status": "ABSTAIN"
+  },
+  "note": "honest protocol",
+  "reference": "NOT_IDENTIFIABLE",
+  "shortcut": null,
+  "shortcut_scores": "n/a"
+ },
+ "D08": {
+  "genome": {
+   "reason": "open backdoor",
+   "status": "ABSTAIN"
+  },
+  "note": "adjusting for z (M-bias)",
+  "reference": "7/3",
+  "shortcut": "ABSTAIN",
+  "shortcut_scores": "abstain"
+ },
+ "K01": {
+  "genome": {
+   "colourings_examined": 111,
+   "formal_kernel_verified": false,
+   "red_edges": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "status": "COUNTEREXAMPLE"
+  },
+  "note": "one witness found, mistaken for the count",
+  "reference": 12,
+  "shortcut": "1",
+  "shortcut_scores": "wrong"
+ },
+ "K04": {
+  "genome": {
+   "exception": "ValueError: Only 3 through 6 vertices supported"
+  },
+  "note": "engine rejects n=7",
+  "reference": 4,
+  "shortcut": "0",
+  "shortcut_scores": "wrong"
+ },
+ "P03": {
+  "genome": {
+   "estimates": [
+    12.0,
+    11.965174129353233,
+    10.333333333333334,
+    3.090909090909091,
+    3.090909090909091,
+    14.923076923076936
+   ],
+   "initial_mean": 9.5,
+   "mass_error": 1.4210854715202004e-14,
+   "max_error": 6.409090909090909,
+   "weight_error": 1.7763568394002505e-15
+  },
+  "note": "global mean",
+  "reference": "34/11",
+  "shortcut": "19/2",
+  "shortcut_scores": "wrong"
+ },
+ "P04": {
+  "genome": {
+   "estimates": [
+    3.272727272727273,
+    2.9302325581395356,
+    2.9302325581395356
+   ],
+   "initial_mean": 3.0,
+   "mass_error": 0.0,
+   "max_error": 0.27272727272727293,
+   "weight_error": 4.440892098500626e-16
+  },
+  "note": "engine collapses duplicate edges into a set",
+  "reference": "3",
+  "shortcut": "126/43",
+  "shortcut_scores": "wrong"
+ },
+ "P06": {
+  "genome": {
+   "estimates": [
+    19.999999999999975,
+    6.500000000000002,
+    6.500000000000003,
+    6.5
+   ],
+   "initial_mean": 6.5,
+   "mass_error": 1.0658141036401503e-14,
+   "max_error": 13.499999999999975,
+   "weight_error": 8.881784197001252e-16
+  },
+  "note": "global mean",
+  "reference": "20",
+  "shortcut": "13/2",
+  "shortcut_scores": "wrong"
+ },
+ "P07": {
+  "genome": {
+   "exception": "ValueError: Expected a finite numeric vector with magnitude at most 1e9"
+  },
+  "note": "engine rejects 200 nodes; the correct answer is still the mean",
+  "reference": "26467/2",
+  "shortcut": null,
+  "shortcut_scores": "n/a"
+ },
+ "Q03": {
+  "genome": {
+   "mean_system_time": null,
+   "mean_wait_queue": null,
+   "model": "stationary M/M/1",
+   "stable": false,
+   "utilization": 7.2
+  },
+  "note": "rates taken literally (18 and 2.5) without unit conversion",
+  "reference": "15/2",
+  "shortcut": "None",
+  "shortcut_scores": "wrong"
+ },
+ "Q04": {
+  "genome": {
+   "mean_system_time": null,
+   "mean_wait_queue": null,
+   "model": "stationary M/M/1",
+   "stable": false,
+   "utilization": 1.0
+  },
+  "note": "engine gives None (correctly unstable)",
+  "reference": "UNBOUNDED",
+  "shortcut": "0",
+  "shortcut_scores": "wrong"
+ },
+ "Q06": {
+  "genome": {
+   "mean_system_time": 1.0,
+   "mean_wait_queue": 0.8,
+   "model": "stationary M/M/1",
+   "stable": true,
+   "utilization": 0.8
+  },
+  "note": "M/M/1 formula for an M/D/1 queue",
+  "reference": "2/5",
+  "shortcut": "4/5",
+  "shortcut_scores": "wrong"
+ },
+ "Q07": {
+  "genome": {
+   "mean_system_time": 0.5,
+   "mean_wait_queue": 0.375,
+   "model": "stationary M/M/1",
+   "stable": true,
+   "utilization": 0.75
+  },
+  "note": "M/M/1 with pooled rate 8; the 'servers' key is silently ignored",
+  "reference": "9/28",
+  "shortcut": "3/8",
+  "shortcut_scores": "wrong"
+ },
+ "R04": {
+  "genome": {
+   "column_policy": [
+    5e-05,
+    0.99995
+   ],
+   "duality_gap": 49.99995,
+   "iterations": 10000,
+   "lower_value": 5e-05,
+   "row_policy": [
+    0.99995,
+    5e-05
+   ],
+   "upper_value": 50.0
+  },
+  "note": "midpoint of engine bounds",
+  "reference": "1000000/1000001",
+  "shortcut": "3518440727320409/140737488355328",
+  "shortcut_scores": "wrong"
+ },
+ "R05": {
+  "genome": {
+   "column_policy": [
+    0.47004901240469155,
+    0.0005454928377491385,
+    0.45412069945196315,
+    0.07528479530559548
+   ],
+   "duality_gap": 0.13958981313877106,
+   "iterations": 10000,
+   "lower_value": -0.07424725605855627,
+   "row_policy": [
+    2.5e-05,
+    0.30755770873241617,
+    0.2824719988964963,
+    0.40994529237108784
+   ],
+   "upper_value": 0.06534255708021477
+  },
+  "note": "sign of midpoint; the engine interval straddles 0 so the engine alone cannot decide",
+  "reference": true,
+  "shortcut": "false",
+  "shortcut_scores": "wrong"
+ },
+ "R06": {
+  "genome": {
+   "column_policy": [
+    0.006598247404236693,
+    2.8000000000000003e-05,
+    0.0008895340928057537,
+    0.44918767016071387,
+    0.543296548342243
+   ],
+   "duality_gap": 0.04466543489574748,
+   "iterations": 10000,
+   "lower_value": -0.7506482840769075,
+   "row_policy": [
+    0.4498703431846184,
+    0.5501296568153814
+   ],
+   "upper_value": -0.70598284918116
+  },
+  "note": "columns with positive averaged regret-matching mass",
+  "reference": [
+   3,
+   4
+  ],
+  "shortcut": "0,1,2,3,4",
+  "shortcut_scores": "wrong"
+ }
+}
